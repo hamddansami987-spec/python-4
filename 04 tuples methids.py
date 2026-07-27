@@ -1,0 +1,6 @@
+a =(1,45,345,67,"ron","lac")
+print(a)
+no=a.index(1)
+print(no)
+i = a.index(45)
+print(i)
